@@ -1,3 +1,4 @@
 # PITS-
-this my 1st Git Repository
+This my 1st Git Repository
+<br>
 Author - Reshma 
